@@ -1,4 +1,8 @@
 function firstChar(text) {
+	if(text === ""){
+		return "";
+	}
+	
   let result = text.trim()[0];
   return result;
 }
