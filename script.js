@@ -1,5 +1,5 @@
 function firstChar(text) {
-  let result = text.splice(0,1);
+  let result = text.trim()[0];
   return result;
 }
 
