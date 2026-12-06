@@ -1,10 +1,10 @@
 function firstChar(text) {
-	if(text === ""){
+	let result = text.trim();
+	if(result === ""){
 		return "";
 	}
 	
-  let result = text.trim()[0];
-  return result;
+  return result[0];
 }
 
 // Do not change the code below
